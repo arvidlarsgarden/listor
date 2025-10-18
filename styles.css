@@ -1,0 +1,11 @@
+ul {
+    list-style-type: lower-alpha;
+}
+
+ol {
+    list-style-type: decimal-leading-zero;
+}
+
+ul ul {
+    list-style-type: lower-greek;
+}
